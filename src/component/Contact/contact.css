@@ -1,0 +1,189 @@
+.contactContainer {
+  min-height: calc(100vh - 75px);
+  background-color: #1e293b; /* dark background */
+  display: flex;
+  justify-content: center;  /* vertical centering */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Inner wrapper to center all content */
+.contactInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;    /* horizontal center */
+  width: 100%;
+  max-width: 65rem;       /* matches your portfolio sections */
+}
+
+.contactTitle {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #7c3aed;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.contactDesc {
+  font-size: 1rem;
+  color: #e5e7eb;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  max-width: 600px;
+  text-align: center;
+}
+
+/* The rest of your CSS remains the same */
+
+
+/* Contact Form */
+.contactForm {
+  background-color: #1e293b;
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 50rem;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0 auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Name Input */
+.name {
+  padding: 12px 15px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.name::placeholder {
+  color: #94a3b8;
+}
+
+.name:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 6px rgba(124, 58, 237, 0.6);
+  outline: none;
+}
+
+/* Email Input */
+.email {
+  padding: 12px 15px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.email::placeholder {
+  color: #94a3b8;
+}
+
+.email:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 6px rgba(124, 58, 237, 0.6);
+  outline: none;
+}
+
+/* Message Textarea */
+.msg {
+  padding: 12px 15px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+  resize: none;
+}
+
+.msg::placeholder {
+  color: #94a3b8;
+}
+
+.msg:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 6px rgba(124, 58, 237, 0.6);
+  outline: none;
+}
+
+.sumbitBtn {
+  background-color: #7c3aed; /* purple accent */
+  color: #f8fafc;
+  padding: 10px 25px;       /* ⬅️ smaller, pill-style */
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  align-self: center;       /* ⬅️ center button instead of full width */
+  width: auto;              /* ⬅️ prevent full stretch */
+}
+
+.sumbitBtn:hover {
+  background-color: #5b21b6;
+  transform: translateY(-2px);
+}
+
+.sumbitBtn:active {
+  transform: translateY(0);
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .contactTitle {
+    font-size: 1.8rem;
+  }
+
+  .contactDesc {
+    font-size: 0.9rem;
+  }
+
+  .contactForm {
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .name,
+  .email,
+  .msg {
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+}
+
+.links {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  gap: 20px;                 /* space between icons */
+  margin-top: 20px;
+}
+
+.link {
+  width: 40px;               /* uniform size */
+  height: 40px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.link:hover {
+  transform: scale(1.1);     /* slight zoom on hover */
+  opacity: 0.8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .links {
+    gap: 15px;
+  }
+  .link {
+    width: 32px;
+    height: 32px;
+  }
+}

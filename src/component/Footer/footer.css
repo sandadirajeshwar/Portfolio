@@ -1,0 +1,35 @@
+.footerSection {
+  background-color: rgba(15, 23, 42, 0.95);      /* Dark blue-gray background */
+  color: #f5f5f5;                /* Light text */
+  text-align: center;             /* Center align text */
+  padding: 20px 10px;             /* Space inside */
+  font-size: 1rem;                /* Readable font */
+  font-weight: 300;               /* Thin, elegant */
+  letter-spacing: 0.5px;          /* Slight spacing */
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Subtle top line */
+
+  max-width: 75rem;               /* Limit width */
+  margin: 0 auto;                 /* Center horizontally */
+  width: 100%;                     /* Full width until max-width */
+}
+
+/* Hover effect if text is link later */
+.footerSection:hover {
+  color: #7c3aed;                 /* Purple accent on hover */
+  transition: color 0.3s ease;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .footerSection {
+    font-size: 0.9rem;
+    padding: 15px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footerSection {
+    font-size: 0.8rem;
+    padding: 12px 5px;
+  }
+}
